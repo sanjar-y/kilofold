@@ -1,0 +1,86 @@
+stages: [test, package, deploy]
+
+variables:
+  MAVEN_OPTS: "-Dmaven.repo.local=$CI_PROJECT_DIR/.m2/repository"
+
+frontend:
+  stage: test
+  image: node:22
+  cache:
+    key: npm-$CI_COMMIT_REF_SLUG
+    paths: [convertly-frontend/.npm]
+  script:
+    - cd convertly-frontend
+    - npm ci --cache .npm --prefer-offline
+    - npm run test:unit
+    - npm run build
+  artifacts:
+    paths: [convertly-backend/src/main/resources/static]
+    expire_in: 1 day
+
+backend:
+  stage: test
+  image: maven:3.9-eclipse-temurin-17
+  cache:
+    key: maven
+    paths: [.m2/repository]
+  script:
+    - cd convertly-backend
+    - mvn -B verify
+  artifacts:
+    when: always
+    reports:
+      junit: convertly-backend/target/surefire-reports/TEST-*.xml
+
+e2e:
+  stage: test
+  image: mcr.microsoft.com/playwright/python:v1.55.0-noble
+  needs: [frontend]
+  script:
+    - apt-get update -qq && apt-get install -y -qq nodejs
+    - pip install --break-system-packages pytest pillow pillow-heif reportlab pypdf opencv-python-headless numpy
+    - cd convertly-frontend
+    - python3 e2e/make_fixtures.py
+    - python3 -m pytest e2e -q
+
+docker-image:
+  stage: package
+  image: docker:27
+  services: [docker:27-dind]
+  needs: [frontend, backend]
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+  variables:
+    DOCKER_TLS_CERTDIR: "/certs"
+  script:
+    - echo "$CI_REGISTRY_PASSWORD" | docker login -u "$CI_REGISTRY_USER" --password-stdin "$CI_REGISTRY"
+    - docker build --build-arg VITE_CONTACT_EMAIL="$VITE_CONTACT_EMAIL" -t "$CI_REGISTRY_IMAGE:$CI_COMMIT_SHORT_SHA" -t "$CI_REGISTRY_IMAGE:latest" .
+    - docker push "$CI_REGISTRY_IMAGE:$CI_COMMIT_SHORT_SHA"
+    - docker push "$CI_REGISTRY_IMAGE:latest"
+
+# Manual deploy to the VPS. Variables: SSH_PRIVATE_KEY, DEPLOY_HOST, DEPLOY_USER, DEPLOY_PATH,
+# DEPLOY_REGISTRY_USER and DEPLOY_REGISTRY_TOKEN (a read-only deploy token). Secrets stay in CI variables.
+deploy:
+  stage: deploy
+  image: alpine:3.20
+  needs: [docker-image]
+  when: manual
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+  environment:
+    name: production
+    url: $APP_BASE_URL
+  before_script:
+    - apk add --no-cache openssh-client
+    - mkdir -p ~/.ssh && chmod 700 ~/.ssh
+    - echo "$SSH_PRIVATE_KEY" | tr -d '\r' > ~/.ssh/id_ed25519 && chmod 600 ~/.ssh/id_ed25519
+    - ssh-keyscan -H "$DEPLOY_HOST" >> ~/.ssh/known_hosts
+  script:
+    - |
+      ssh "$DEPLOY_USER@$DEPLOY_HOST" "set -e
+        echo '$DEPLOY_REGISTRY_TOKEN' | docker login -u '$DEPLOY_REGISTRY_USER' --password-stdin '$CI_REGISTRY'
+        cd '$DEPLOY_PATH'
+        sed -i '/^IMAGE=/d' .env && echo 'IMAGE=$CI_REGISTRY_IMAGE:$CI_COMMIT_SHORT_SHA' >> .env
+        docker compose pull app
+        docker compose up -d
+        docker image prune -f"

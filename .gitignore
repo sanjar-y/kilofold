@@ -1,0 +1,7 @@
+.env
+node_modules/
+target/
+convertly-backend/src/main/resources/static/
+convertly-frontend/e2e/fixtures/
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,1875 @@
+{
+ "commonFaq": [
+  {
+   "q": "Are my files uploaded to a server?",
+   "a": "No. Every conversion, compression and PDF operation runs inside your browser, so your files never leave your device. Once the page has loaded you can even switch off your internet connection and keep working."
+  },
+  {
+   "q": "Is there a file size limit or a daily limit?",
+   "a": "Kilofold has no accounts, no daily limits and no watermarks. The practical limit is your device's memory, so very large files of several hundred megabytes may be slow on older phones."
+  },
+  {
+   "q": "Which browsers are supported?",
+   "a": "Current versions of Chrome, Edge, Firefox and Safari. Creating WebP images is not possible in Safari, and the tool tells you when a feature is unavailable in your browser."
+  }
+ ],
+ "home": {
+  "title": "Free Online File Converter & Compressor - 100% Private | Kilofold",
+  "description": "Compress images, convert WebP, HEIC and PNG, merge or split PDFs and make QR codes. Free, no sign-up, and your files never leave your device.",
+  "h1": "Free Online File Converter & Compressor",
+  "intro": "Kilofold is a collection of fast, free file tools that run entirely inside your web browser. Compress photos for email and forms, convert WebP or iPhone HEIC images to JPG, merge or split PDFs, create QR codes and more. Because nothing is uploaded, conversions start instantly and your documents stay private. There are no accounts, no daily limits and no watermarks.",
+  "inputs": "images or PDF files",
+  "action": "Choose a one-click action that appears after you add a file, or open any tool from the grid and adjust its options.",
+  "faq": [
+   {
+    "q": "Which file types can I convert?",
+    "a": "You can work with JPG, PNG, WebP, HEIC and PDF files, plus ZIP archives and plain text for QR codes. Each tool page lists exactly which formats it accepts and which it produces."
+   },
+   {
+    "q": "Does Kilofold work offline?",
+    "a": "Yes. After your first visit the site can be installed as an app from your browser menu, and the tools you have already opened keep working without a connection."
+   },
+   {
+    "q": "Do I need to install anything?",
+    "a": "No. Everything works in a current browser such as Chrome, Edge, Firefox or Safari, on phones, tablets and computers. You can optionally install the site as an app from your browser menu."
+   },
+   {
+    "q": "How is the site paid for?",
+    "a": "By advertising. Ads are labelled and kept away from the controls. There are no paid tiers, accounts or watermarks."
+   }
+  ],
+  "sections": [
+   {
+    "h": "Why these tools run in your browser",
+    "p": [
+     "Most online converters work by uploading your file to a server, processing it there and sending a result back. That approach is slow on weak connections and means a copy of your passport scan, invoice or family photo passes through a machine you know nothing about. This site takes the opposite approach: the conversion code is delivered to your browser once and then runs on your own device, so the files themselves are never transmitted. It also means the tools keep working if your connection drops after the page has loaded."
+    ]
+   },
+   {
+    "h": "Which tool should I use?",
+    "p": [
+     "If an upload form complains that a photo is too big, start with the Image Compressor, or Compress to KB when the limit is a specific number. If a picture will not open on your computer, the HEIC to JPG and WebP to JPG converters fix the two most common cases. Preparing a website? Resize images to the right dimensions, convert them to WebP and make a favicon with PNG to ICO. For documents, combine scans with Images to PDF, join files with Merge PDF, extract pages with Split PDF, or turn pages into pictures with PDF to JPG. The QR Code Generator and the ZIP tool cover the odds and ends."
+    ]
+   },
+   {
+    "h": "Built to be quick and light",
+    "p": [
+     "There are no accounts, no daily limits and no watermarks. Each tool loads only the code it needs, so the first page is small and heavy libraries such as the HEIC decoder and the PDF engine are fetched only when you open the page that uses them. Results appear file by file, and the Next buttons let you pass a finished file straight to another tool, for example from HEIC to JPG and then on to the compressor, without choosing it again."
+    ]
+   },
+   {
+    "h": "What to expect from the results",
+    "p": [
+     "Lossy formats such as JPG and WebP trade a little detail for a lot of size, and the tools show you the saving so you can decide. Very large files depend on your device memory. Where a browser cannot do something, for instance Safari cannot create WebP images, the tool says so instead of failing silently."
+    ]
+   }
+  ]
+ },
+ "tools": [
+  {
+   "slug": "compress-image",
+   "name": "Image Compressor",
+   "short": "Shrink JPG, PNG, WebP fast",
+   "icon": "🗜️",
+   "cats": [
+    "Compress",
+    "Images"
+   ],
+   "title": "Image Compressor - Reduce JPG, PNG & WebP Size Online",
+   "description": "Compress JPG, PNG and WebP images in your browser with a quality slider and live before/after size. Free, private, no upload.",
+   "h1": "Compress Images Online",
+   "intro": "Large photos slow down websites, fill inboxes and get rejected by upload forms. This compressor reduces the file size of JPG, PNG and WebP images by re-encoding them at the quality you choose, and shows exactly how much space you saved. Everything happens on your device, so even private photos never leave it.",
+   "inputs": "JPG, PNG or WebP images",
+   "action": "Move the quality slider, optionally limit the longest side or switch the output format, and watch the size update live.",
+   "libs": "Canvas API",
+   "related": [
+    "compress-image-to-kb",
+    "resize-image",
+    "jpg-to-webp",
+    "images-to-pdf",
+    "compress-jpg",
+    "compress-png"
+   ],
+   "faq": [
+    {
+     "q": "How much can I reduce an image?",
+     "a": "Photos usually shrink by 60 to 90 percent at around 70 to 80 percent quality with little visible change. Screenshots and PNG graphics save less, so try switching the output to WebP for a bigger reduction."
+    },
+    {
+     "q": "Which quality setting should I use?",
+     "a": "A setting of 75 to 85 percent is a good balance for web pages and email. Go lower for thumbnails and higher if you plan to print or edit the image again."
+    },
+    {
+     "q": "Does compressing reduce the image dimensions?",
+     "a": "Not unless you ask it to. By default the width and height stay the same and only the encoding quality changes. Choose a value under \"Longest side\" to scale the picture down as well, which gives the biggest savings."
+    },
+    {
+     "q": "Can I compress many images at once?",
+     "a": "Yes. Drop or select as many files as you like. Each one is processed in turn, appears in the list as soon as it is ready, and you can download them individually or all together as one ZIP file."
+    }
+   ],
+   "sections": [
+    {
+     "h": "What this compressor does",
+     "p": [
+      "The Image Compressor re-encodes your picture at a lower quality setting and, if you ask it to, at a smaller pixel size. Most of the weight in a photo comes from fine detail that the eye barely notices, so dropping the quality from 100 to about 80 percent usually removes more than half of the bytes while the picture looks the same on a phone or laptop screen. The tool shows the original size, the new size and the percentage saved for every file, so you can see the effect of each change immediately."
+     ]
+    },
+    {
+     "h": "When to use it",
+     "p": [
+      "Use it before attaching photos to an email that keeps bouncing, before uploading product pictures to an online shop, when a website builder complains that a header image is too heavy, or when a phone gallery has filled the storage on a cheap cloud plan. It is also the quickest way to prepare screenshots for a document or a support ticket, where a 4 MB PNG is overkill. Smaller images load faster for the people who open them, which matters most on mobile connections."
+     ]
+    },
+    {
+     "h": "Tips for the best result",
+     "p": [
+      "Start at 80 percent and move the slider down in steps of five until you notice a change, then go back up one step. If the image will be printed or edited again, stay above 90 percent. Limiting the longest side to 1600 or 2048 pixels saves far more space than quality alone, because a 12-megapixel camera photo is much larger than any screen needs. For photographs, choose WebP when the receiving site supports it; for flat graphics with few colours, PNG already compresses well and may only shrink a little."
+     ]
+    },
+    {
+     "h": "Limits worth knowing",
+     "p": [
+      "PNG is a lossless format, so the quality slider has little effect on it. If a PNG will not shrink, switch the output to WebP or JPG. JPG has no transparency, so transparent areas are filled with white when you convert a PNG to JPG. The tool never gives you back a file larger than the original: when re-encoding would make it bigger, you keep the original and see a note that it was already well optimised. Photos above roughly 16 megapixels are scaled down slightly, because phone browsers cannot draw larger images."
+     ]
+    },
+    {
+     "h": "If something goes wrong",
+     "p": [
+      "If a file is skipped, the message under the progress bar names it and explains why, most often because the file is damaged or is not really a JPG, PNG or WebP image. Renaming a file does not change what it is. If the page feels slow with many large photos, process them in smaller batches. Results appear one by one as each file finishes, so you can start downloading while the rest are still working."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "compress-image-to-kb",
+   "name": "Compress to KB",
+   "short": "Hit exact KB targets fast",
+   "icon": "🎯",
+   "cats": [
+    "Compress",
+    "Images"
+   ],
+   "title": "Compress Image to Exact KB - 50KB, 100KB, 200KB",
+   "description": "Reduce a photo to a specific file size like 50KB, 100KB or 200KB for visa, exam and job forms. Free and private, runs in your browser.",
+   "h1": "Compress Image to a Specific Size (KB)",
+   "intro": "Government portals, visa applications, exam registrations and job sites often demand a photo under a strict limit such as 50 KB or 200 KB. This tool automatically lowers quality and, if necessary, dimensions until your image fits the target size you pick, so you do not have to guess with a slider.",
+   "inputs": "JPG, PNG or WebP photos",
+   "action": "Choose a target such as 50, 100 or 200 KB, or type your own, and the tool searches for the best quality that fits.",
+   "libs": "browser-image-compression",
+   "related": [
+    "compress-image",
+    "resize-image",
+    "images-to-pdf",
+    "jpg-to-webp",
+    "compress-image-to-100kb",
+    "compress-image-to-50kb"
+   ],
+   "faq": [
+    {
+     "q": "Will the result be exactly the size I choose?",
+     "a": "The tool aims to land just under your target. Very small targets on large photos may force a visible drop in resolution, and the badge next to each result tells you whether the goal was reached."
+    },
+    {
+     "q": "What are typical size limits for forms?",
+     "a": "Passport-style photos are often 20 to 100 KB, signatures 10 to 50 KB and ID scans 200 to 500 KB. Always check the exact requirement of the website you are using."
+    },
+    {
+     "q": "Why was my PNG saved as a JPG?",
+     "a": "PNG keeps every pixel exactly, so it cannot be squeezed to a small size by lowering quality. To reach a size limit the tool switches PNG images to JPG, and tells you it did. If the form requires PNG, use the Image Resizer to shrink the dimensions instead."
+    },
+    {
+     "q": "Does my photo leave my computer?",
+     "a": "No. The size search runs in your browser using a background worker. Nothing is uploaded, so passport and ID photos stay on your device."
+    }
+   ],
+   "sections": [
+    {
+     "h": "What this tool does",
+     "p": [
+      "Many application portals, government websites and job boards reject an upload unless the photo is below a fixed size, such as 50 KB for a passport-style picture or 200 KB for a scanned signature. This tool takes your image and searches for the best quality and dimensions that fit under the number you type. Instead of guessing with a slider and retrying, you pick the target and get a file that is already within the limit."
+     ]
+    },
+    {
+     "h": "When to use it",
+     "p": [
+      "Typical cases are visa and exam applications, university admission forms, ID card renewals, online banking onboarding and any form that says \"maximum file size 100 KB\". It also helps with email signatures, forum avatars and CMS fields that cap uploads. Choose one of the presets (20, 50, 100, 200 or 500 KB) or enter any value from 5 KB upward."
+     ]
+    },
+    {
+     "h": "How the target is reached",
+     "p": [
+      "The compressor repeatedly lowers the encoding quality and, if that is not enough, the pixel dimensions, stopping as soon as the file is below your target. The result is usually slightly under the limit rather than exactly equal to it, which is what upload forms need. Because JPG and WebP are lossy, they can reach small sizes; PNG cannot, so PNG inputs are saved as JPG by default and the result tells you when the format changed."
+     ]
+    },
+    {
+     "h": "Tips for passport and signature photos",
+     "p": [
+      "Crop your picture to the required shape before compressing, because cropping removes pixels without costing quality. Very small targets such as 20 KB only work if the picture is small too, so a 600 by 800 pixel photo is a realistic starting point. If the face looks too soft at 20 KB, aim for 30 or 40 KB if the form allows it. Always check the form for a required format: some accept only JPG."
+     ]
+    },
+    {
+     "h": "When the target cannot be reached",
+     "p": [
+      "If an image is very detailed and the target very low, the tool does its best and then shows a warning that it could not get below the limit. In that case use the Image Resizer to reduce the pixel dimensions first, or choose a higher target. Photos taken on modern phones are often 3 to 8 MB, so a 100 KB target is realistic, whereas 5 KB is only possible for tiny pictures."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "resize-image",
+   "name": "Image Resizer",
+   "short": "Resize by pixels or percent",
+   "icon": "📐",
+   "cats": [
+    "Images"
+   ],
+   "title": "Image Resizer - Resize Photos by Pixels or Percent",
+   "description": "Resize images by exact pixels, percentage or social media presets. Fast, free and private, runs in your browser.",
+   "h1": "Resize Images Online",
+   "intro": "Need a profile picture, a blog banner or a smaller photo for email? Resize images to exact pixel dimensions, scale them by percentage or pick a social media preset. Resizing is done with your browser's canvas, so it is instant and your files stay on your device.",
+   "inputs": "JPG, PNG or WebP images",
+   "action": "Enter a width and height, a percentage, or choose a preset, then keep or release the aspect ratio lock.",
+   "libs": "Canvas API",
+   "related": [
+    "compress-image",
+    "compress-image-to-kb",
+    "webp-to-jpg",
+    "png-to-ico"
+   ],
+   "faq": [
+    {
+     "q": "Will resizing reduce quality?",
+     "a": "Making an image smaller keeps it sharp. Enlarging beyond the original size cannot add detail, so the picture may look soft."
+    },
+    {
+     "q": "What size should social media images be?",
+     "a": "Common sizes are 1080 by 1080 pixels for Instagram posts, 1200 by 630 for link previews and 1500 by 500 for X banners, but platforms change them often."
+    },
+    {
+     "q": "What does \"crop to fill\" mean?",
+     "a": "When the preset has a different shape from your picture, crop to fill scales the image until it covers the whole target and trims the overflow from the centre. \"Fit inside\" keeps the entire picture and leaves it smaller on one side."
+    },
+    {
+     "q": "Can I resize many images to the same size?",
+     "a": "Yes. Add all the images, choose your setting once, and every file is resized the same way. Download them one by one or as a single ZIP."
+    }
+   ],
+   "sections": [
+    {
+     "h": "What the Image Resizer does",
+     "p": [
+      "This tool changes the pixel dimensions of a picture. You can type an exact width or height, scale by a percentage, or pick a ready-made size for social networks and screens. Resizing differs from compressing: compression keeps the dimensions and reduces the data, while resizing changes how many pixels the picture has. Both shrink the file, and for large camera photos, resizing is usually the more effective of the two."
+     ]
+    },
+    {
+     "h": "Three ways to resize",
+     "p": [
+      "By pixels lets you set a width, a height or both. With the aspect-ratio lock on, enter just one value and the other follows automatically, so nothing gets stretched. By percentage is handy when you only want \"half the size\" for a whole batch of different pictures. Social presets provide common sizes such as 1080 by 1080 for square posts, 1200 by 630 for link previews, 1500 by 500 for banner headers and 1920 by 1080 for full HD, with a choice between cropping to fill the exact size or fitting the whole image inside it."
+     ]
+    },
+    {
+     "h": "When to use it",
+     "p": [
+      "Resize before uploading to a site that displays pictures at a fixed width, before building a presentation where a 6000-pixel photo only appears at 1000 pixels, or when you need an avatar, a thumbnail or a link-preview image of a precise size. Shrinking images before sending them also saves your recipients mobile data."
+     ]
+    },
+    {
+     "h": "Quality and enlarging",
+     "p": [
+      "Making a picture smaller is safe: the tool uses high-quality smoothing so edges stay clean. Making it larger cannot add detail that was never captured, so enlarged images look soft; use enlargement only when a form demands a minimum size. Choose PNG as the output when you need transparency or sharp text, JPG for photographs, and WebP for the smallest files where supported."
+     ]
+    },
+    {
+     "h": "Troubleshooting",
+     "p": [
+      "If nothing appears, check that you entered a width or a height and that the picture is a JPG, PNG or WebP file. Extremely large pictures are limited to about 16 megapixels so that phones and tablets do not run out of memory; the tool reduces them and still produces a result. With the lock off you must provide both values, and the picture will be stretched to exactly that shape."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "webp-to-jpg",
+   "name": "WebP to JPG",
+   "short": "Turn WebP into JPG, PNG",
+   "icon": "🖼️",
+   "cats": [
+    "Images"
+   ],
+   "title": "WebP to JPG & PNG Converter - Free and Private",
+   "description": "Convert WebP images to JPG or PNG instantly in your browser. Batch convert and download as ZIP. No upload, no sign-up.",
+   "h1": "Convert WebP to JPG or PNG",
+   "intro": "WebP is great for websites but many apps, printers and forms still expect JPG or PNG. Drop one or many WebP files here and convert them in a click. Transparent areas are filled with white for JPG, or preserved if you choose PNG.",
+   "inputs": "WebP images",
+   "action": "Pick JPG or PNG as the output, adjust quality for JPG, and your converted files appear instantly.",
+   "libs": "Canvas API",
+   "related": [
+    "jpg-to-webp",
+    "compress-image",
+    "heic-to-jpg",
+    "resize-image",
+    "webp-to-png"
+   ],
+   "faq": [
+    {
+     "q": "Why can't I open a WebP file?",
+     "a": "Older image editors and some document tools do not support WebP. Converting to JPG or PNG makes the picture compatible everywhere."
+    },
+    {
+     "q": "JPG or PNG: which should I choose?",
+     "a": "Choose JPG for photos and smaller files. Choose PNG when you need transparency or sharp text and graphics."
+    },
+    {
+     "q": "Will the converted image look different?",
+     "a": "For JPG at 90 percent quality the difference is not visible in normal viewing. PNG output is lossless relative to the decoded WebP, so it will look identical but the file can be larger."
+    },
+    {
+     "q": "Is there a limit on how many WebP files I can convert?",
+     "a": "There is no fixed limit. Because everything happens on your device, the practical limit is your memory, so for very large batches convert in groups of a few dozen."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Why convert WebP images",
+     "p": [
+      "WebP is a modern image format created by Google that makes pictures smaller than JPG. Websites love it, but plenty of software does not: older photo editors, some email programs, print shops, document editors and upload forms still accept only JPG or PNG. When you save a picture from a web page and end up with a .webp file that will not open or upload, this converter turns it into a format everything understands."
+     ]
+    },
+    {
+     "h": "Choosing JPG or PNG",
+     "p": [
+      "Pick JPG for photographs. It produces small files that are accepted almost everywhere, and the quality slider lets you balance size and sharpness. Pick PNG for graphics, screenshots, logos and anything with transparency, because PNG is lossless and keeps transparent areas. When a WebP with transparency is converted to JPG, the transparent areas become white, since JPG cannot store transparency."
+     ]
+    },
+    {
+     "h": "Step by step",
+     "p": [
+      "Drop one or more .webp files on the page. Choose the output format. Adjust the quality if you picked JPG; a value around 90 percent is a good default that is visually identical for most images. Each converted file appears as soon as it is ready, and you can download single files or everything as a ZIP. If you want to shrink the result further, use the Next buttons to send it to the compressor without uploading it again."
+     ]
+    },
+    {
+     "h": "Things to be aware of",
+     "p": [
+      "Animated WebP files are converted to a still image of the first frame. Converting a WebP to JPG re-encodes the picture, which cannot restore detail lost when the original was made, so keep your WebP file if you may need the best quality later. File names are kept, with only the extension changed."
+     ]
+    },
+    {
+     "h": "Troubleshooting",
+     "p": [
+      "If a file is rejected, check that it is genuinely a WebP image; some downloads have a .webp extension but are actually JPG or PNG, and those can be used directly. A message under the progress bar names any file that could not be read, for example because the download was incomplete. Your other files are still converted."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "jpg-to-webp",
+   "name": "JPG to WebP",
+   "short": "Make smaller WebP images fast",
+   "icon": "⚡",
+   "cats": [
+    "Images",
+    "Compress"
+   ],
+   "title": "JPG & PNG to WebP Converter - Smaller Images, Free",
+   "description": "Convert JPG and PNG images to WebP to cut file size by up to 35%. Batch convert in your browser. Free, private, no upload.",
+   "h1": "Convert JPG or PNG to WebP",
+   "intro": "WebP images are typically 25 to 35 percent smaller than JPG at similar quality, which makes pages load faster and improves Core Web Vitals. Convert your JPG and PNG files to WebP here, in bulk, without uploading anything.",
+   "inputs": "JPG or PNG images",
+   "action": "Set the WebP quality and the converted images are generated immediately, so you can compare sizes before you download.",
+   "libs": "Canvas API",
+   "related": [
+    "webp-to-jpg",
+    "compress-image",
+    "resize-image",
+    "compress-image-to-kb",
+    "png-to-webp"
+   ],
+   "faq": [
+    {
+     "q": "Is WebP supported by all browsers?",
+     "a": "Yes, all current versions of Chrome, Edge, Firefox and Safari support WebP, so it is safe for almost every website."
+    },
+    {
+     "q": "Does WebP keep transparency?",
+     "a": "Yes. WebP supports transparent backgrounds like PNG, usually with a much smaller file size."
+    },
+    {
+     "q": "Should I delete my original JPG files after converting?",
+     "a": "Not right away. Keep originals until you have checked the WebP versions on the sites and devices that matter to you, because re-converting a lossy file again loses additional quality."
+    },
+    {
+     "q": "Can WebP files be opened by everyone?",
+     "a": "Current versions of Chrome, Edge, Firefox and Safari open them, as do most modern apps. Some older software and many print services still expect JPG, so use the WebP to JPG tool if you need to go back."
+    }
+   ],
+   "sections": [
+    {
+     "h": "What WebP gives you",
+     "p": [
+      "WebP typically produces files 25 to 35 percent smaller than JPG at the same visual quality, and it supports transparency like PNG. That makes it the natural choice for websites, online shops and blogs where faster loading helps both visitors and search rankings. This tool converts your JPG and PNG images into WebP directly in the browser and shows the new size next to the original, so you can see what you saved."
+     ]
+    },
+    {
+     "h": "When to use it",
+     "p": [
+      "Convert images before adding them to a website or content management system that supports WebP, before publishing a performance-optimised page, or when you want smaller pictures for an app. If you are not sure the destination accepts WebP, keep the original as a fallback: nearly every current browser displays WebP, but some older editors and print services do not."
+     ]
+    },
+    {
+     "h": "Picking a quality value",
+     "p": [
+      "A quality of 80 to 85 percent is a sound default for photographs. For graphics with sharp edges, such as logos or interface screenshots, try 90 or higher. Lower values give smaller files but may produce visible blocks in smooth gradients such as skies. Compare the result with the original before you replace anything."
+     ]
+    },
+    {
+     "h": "Browser support for creating WebP",
+     "p": [
+      "Creating WebP files uses a feature of your browser. Chrome, Edge, Firefox and Opera support it. Safari on iPhone, iPad and Mac cannot create WebP files, so on those devices this tool tells you plainly instead of silently giving you the wrong format. In that case, open the page in another browser. Displaying WebP images is a separate matter and works in current Safari."
+     ]
+    },
+    {
+     "h": "Transparency and large images",
+     "p": [
+      "PNG images with transparent backgrounds keep their transparency when converted to WebP. JPG has none to keep. Very large images are limited to about 16 megapixels to keep memory use safe on mobile devices; a 24-megapixel photo is scaled down slightly before conversion."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "heic-to-jpg",
+   "name": "HEIC to JPG",
+   "short": "Open iPhone photos anywhere",
+   "icon": "📱",
+   "cats": [
+    "Images"
+   ],
+   "title": "HEIC to JPG & PNG Converter - iPhone Photos, Free",
+   "description": "Convert iPhone HEIC photos to JPG or PNG in your browser. Batch conversion, no upload, no sign-up.",
+   "h1": "Convert HEIC to JPG or PNG",
+   "intro": "iPhones save photos as HEIC, which many Windows apps, websites and printers cannot open. Convert HEIC and HEIF photos to universal JPG or PNG files here. The conversion happens locally, so your personal photos are never sent anywhere.",
+   "inputs": "HEIC or HEIF photos",
+   "action": "Choose JPG or PNG, adjust quality, and wait a moment while each photo is decoded in your browser.",
+   "libs": "heic2any",
+   "related": [
+    "compress-image",
+    "resize-image",
+    "images-to-pdf",
+    "webp-to-jpg",
+    "heic-to-png"
+   ],
+   "faq": [
+    {
+     "q": "Why are iPhone photos in HEIC?",
+     "a": "HEIC stores photos at roughly half the size of JPG with the same quality, which saves space on your phone."
+    },
+    {
+     "q": "Why is HEIC conversion slower?",
+     "a": "Decoding HEIC is demanding, so large batches can take a few seconds per photo, especially on older devices."
+    },
+    {
+     "q": "Will converting lose quality?",
+     "a": "JPG at 90 to 95 percent looks the same to the eye. If you need to avoid any additional loss, choose PNG, with the trade-off of a much larger file."
+    },
+    {
+     "q": "Does the conversion keep the date and location?",
+     "a": "The converted image is a fresh file made from the picture pixels, so most metadata such as GPS location is not copied. That makes it safer to share, but if you need the information, keep the original."
+    }
+   ],
+   "sections": [
+    {
+     "h": "What HEIC is and why it causes trouble",
+     "p": [
+      "Since iOS 11, iPhones save photos in HEIC (also called HEIF) by default because the format stores the same picture in about half the space of JPG. The catch is compatibility: Windows needs an extension to open HEIC, many websites and forms reject it, and most Android phones and older Macs cannot display it. Converting to JPG, or to PNG when you need lossless output, solves the problem without changing the look of the photo."
+     ]
+    },
+    {
+     "h": "How to convert iPhone photos",
+     "p": [
+      "Drop your .heic or .heif files into the page. You can select many photos at once. Choose JPG, which is the best choice for sharing and uploading, or PNG for an uncompressed copy. Leave the quality slider near 90 percent for a result that is practically identical to the original. Each photo is converted and appears in the list in turn; you can download it directly or collect everything as a ZIP."
+     ]
+    },
+    {
+     "h": "Why it takes a moment",
+     "p": [
+      "Decoding HEIC is a heavy task that normally relies on special software. This site does it with a decoder that runs inside your browser, so nothing is uploaded, but it needs a few seconds per photo, more for large panoramas or on older phones. The decoder is loaded only when you open this page, so it does not slow down the rest of the site. For the smoothest experience, convert in batches of about twenty photos at a time."
+     ]
+    },
+    {
+     "h": "Alternatives on the iPhone itself",
+     "p": [
+      "If you often need JPG, you can change the camera setting to \"Most Compatible\" under Settings, Camera, Formats, so new photos are saved as JPG. Emailing a photo from the Photos app can also convert it. For photos you already have, this converter is the fastest way to handle many at once."
+     ]
+    },
+    {
+     "h": "Troubleshooting",
+     "p": [
+      "If a photo fails with a message that it could not be decoded, it may have been copied incompletely or come from a variant that the decoder does not support, such as certain image sequences. Try exporting it again from the Photos app. Live Photos convert as a still image of the main frame. Metadata such as location may not be carried over, which is often a privacy benefit when sharing."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "png-to-ico",
+   "name": "PNG to ICO",
+   "short": "Create favicons from PNG images",
+   "icon": "🔷",
+   "cats": [
+    "Images"
+   ],
+   "title": "PNG to ICO Converter - Create Favicons Online",
+   "description": "Turn PNG images into ICO favicon files with multiple sizes. Free, private and processed in your browser.",
+   "h1": "Convert PNG to ICO",
+   "intro": "Favicons and Windows icons use the ICO format. Convert a square PNG into an ICO file that contains the standard 16, 32 and 48 pixel sizes so your site looks sharp in browser tabs, bookmarks and shortcuts.",
+   "inputs": "a square PNG image",
+   "action": "Select which icon sizes to include, preview them, and download the finished ICO file.",
+   "libs": "Canvas API + ICO header writer",
+   "related": [
+    "resize-image",
+    "compress-image",
+    "webp-to-jpg",
+    "qr-code-generator"
+   ],
+   "faq": [
+    {
+     "q": "What size should my source PNG be?",
+     "a": "Use a square image of at least 256 by 256 pixels so every icon size stays crisp."
+    },
+    {
+     "q": "Do I still need an ICO favicon?",
+     "a": "Modern browsers accept PNG and SVG icons, but a favicon.ico in your site root remains the most compatible fallback."
+    },
+    {
+     "q": "What is the largest size an ICO can store?",
+     "a": "The format allows up to 256 by 256 pixels per image, which is why 256 is the largest option here."
+    },
+    {
+     "q": "Does the ICO keep transparency?",
+     "a": "Yes. Each size is stored as a PNG with an alpha channel, so transparent areas in your source stay transparent."
+    }
+   ],
+   "sections": [
+    {
+     "h": "What an ICO file is for",
+     "p": [
+      "An ICO file is a small container that holds the same icon at several sizes. Windows uses it for desktop shortcuts and application icons, and browsers use a favicon.ico for the little symbol in a tab. This tool turns a PNG picture into a proper multi-size ICO, writing the file structure itself and storing each size as a compressed PNG, which is the modern and widely supported way to do it."
+     ]
+    },
+    {
+     "h": "Choosing sizes",
+     "p": [
+      "The default sizes of 16, 32 and 48 pixels cover browser tabs, bookmarks and standard Windows icons. Add 64 and 128 for larger shortcut views, and 256 for the high-resolution icons that Windows shows in large Explorer thumbnails. Every size you tick is generated separately from your source image and shown in a preview strip so you can check how the smallest sizes hold up before you download."
+     ]
+    },
+    {
+     "h": "Preparing the source image",
+     "p": [
+      "Start from a square PNG that is at least 256 by 256 pixels, with a transparent background if the icon should not have a box around it. Simple shapes with few details and bold colours work best, because at 16 pixels a thin line or small text becomes unreadable. If your image is not square, the tool crops it to a centred square and tells you; for full control, use the Image Resizer first."
+     ]
+    },
+    {
+     "h": "Using the result on a website",
+     "p": [
+      "Save the file as favicon.ico in the root of your site and add a link tag to the page head. Many sites also add a PNG or SVG icon for modern browsers and a 180-pixel Apple touch icon, but the ICO remains the most universal fallback and is still requested automatically by some crawlers and older browsers."
+     ]
+    },
+    {
+     "h": "Troubleshooting",
+     "p": [
+      "If the preview looks blurry at 16 pixels, simplify the design: remove fine text and thin borders. If the output has a white or black box, your PNG has no transparency; export it again with a transparent background from your editor. Only PNG files are accepted here; convert other formats with the WebP to JPG or Image Resizer tools first."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "images-to-pdf",
+   "name": "Images to PDF",
+   "short": "Combine photos into one PDF",
+   "icon": "📄",
+   "cats": [
+    "PDF"
+   ],
+   "title": "Images to PDF Converter - Combine Photos into One PDF",
+   "description": "Combine JPG, PNG and WebP images into a single PDF. Reorder pages and choose page size. Free and private in your browser.",
+   "h1": "Convert Images to PDF",
+   "intro": "Turn scanned pages, receipts or photos into one tidy PDF. Add several images, arrange them in the order you want and choose a page size and margin. The PDF is built entirely in your browser, so sensitive documents stay private.",
+   "inputs": "JPG, PNG or WebP images",
+   "action": "Reorder the images, choose A4, Letter or fit-to-image page size, and create the PDF.",
+   "libs": "jsPDF",
+   "related": [
+    "merge-pdf",
+    "compress-image",
+    "heic-to-jpg",
+    "pdf-to-jpg",
+    "jpg-to-pdf",
+    "png-to-pdf"
+   ],
+   "faq": [
+    {
+     "q": "Can I mix different image types?",
+     "a": "Yes. JPG, PNG and WebP images can be combined in a single PDF, one per page."
+    },
+    {
+     "q": "How do I keep the PDF small?",
+     "a": "Compress your images first, then convert them to PDF. Smaller images produce a much lighter document."
+    },
+    {
+     "q": "Can I change the order of pages after adding images?",
+     "a": "Yes. Use the arrow buttons next to each image to move it up or down before you create the PDF."
+    },
+    {
+     "q": "Are my images changed when placed in the PDF?",
+     "a": "JPG and PNG files are embedded as they are, so there is no extra quality loss. Only formats a PDF cannot hold directly, like WebP, are converted first."
+    }
+   ],
+   "sections": [
+    {
+     "h": "What this tool does",
+     "p": [
+      "Images to PDF puts one or more pictures into a single PDF document, with each picture on its own page. It is the fastest way to turn phone photos of paperwork, receipts, handwritten notes or scanned pages into one tidy file that you can email, upload to a portal or print. Because the PDF is built on your device, private documents never leave it."
+     ]
+    },
+    {
+     "h": "Page size, orientation and margins",
+     "p": [
+      "Choose A4 or US Letter for documents that will be printed or submitted, or \"Fit to image\" to make each page exactly as large as its picture, which is ideal for screenshots and artwork. With a fixed page size, the orientation can follow each image automatically, so wide pictures get landscape pages and tall ones portrait. A margin of 10 mm keeps content away from the edge where printers often clip, and no margin makes the picture fill the page."
+     ]
+    },
+    {
+     "h": "Ordering and combining",
+     "p": [
+      "The list shows your pictures in page order. Use the up and down buttons to rearrange them and the cross to remove one. You can mix JPG, PNG and WebP in the same document. When you are happy with the order, press Create PDF. To add pages from existing PDFs afterwards, send the result to Merge PDF using the Next button."
+     ]
+    },
+    {
+     "h": "Keeping the file small",
+     "p": [
+      "JPG and PNG images are placed into the PDF as they are, without another round of compression, so quality is preserved and no time is wasted. That also means the PDF is roughly as large as your pictures combined. If it is too big for an upload limit, compress the images first with the Image Compressor or reduce their pixel size, then build the PDF."
+     ]
+    },
+    {
+     "h": "Troubleshooting",
+     "p": [
+      "Photos that look sideways in the PDF are usually phone pictures that rely on orientation metadata; the tool detects this and redraws such photos upright. WebP images are first converted through the browser, which takes slightly longer. If creation fails for a very large set of high-resolution photos, build the PDF in two parts and merge them afterwards."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "pdf-to-jpg",
+   "name": "PDF to JPG",
+   "short": "Turn PDF pages into images",
+   "icon": "🖨️",
+   "cats": [
+    "PDF"
+   ],
+   "title": "PDF to JPG & PNG Converter - Pages as Images",
+   "description": "Convert every PDF page to a JPG or PNG image in your browser. Choose resolution and download as ZIP. Free and private.",
+   "h1": "Convert PDF to JPG or PNG",
+   "intro": "Need a PDF page as a picture for a presentation, chat or website? This tool renders each page of your PDF into a JPG or PNG image at the resolution you choose. Rendering uses PDF.js inside your browser, so your document is never uploaded.",
+   "inputs": "a PDF file",
+   "action": "Pick JPG or PNG, choose a resolution, and download single pages or all pages as a ZIP.",
+   "libs": "pdfjs-dist + jszip",
+   "related": [
+    "merge-pdf",
+    "split-pdf",
+    "images-to-pdf",
+    "compress-image",
+    "pdf-to-png"
+   ],
+   "faq": [
+    {
+     "q": "What resolution should I choose?",
+     "a": "150 DPI suits screens and chat. Use 300 DPI for printing or when small text must stay readable."
+    },
+    {
+     "q": "Can I convert only some pages?",
+     "a": "Yes. Select the pages you want before exporting, or split the PDF first."
+    },
+    {
+     "q": "Can I convert only one page?",
+     "a": "Yes. Type the page number into the pages field, for example 4, and only that page is converted."
+    },
+    {
+     "q": "Why are the converted images so large?",
+     "a": "High DPI values produce many pixels. For screen use, 72 or 150 DPI is plenty and gives much smaller files. You can also pass the images to the Image Compressor afterwards."
+    }
+   ],
+   "sections": [
+    {
+     "h": "What this tool does",
+     "p": [
+      "PDF to JPG renders the pages of a PDF as pictures. Use it to share a single page as an image in a chat app, to place a page on a slide or website, to extract a scanned signature, or to get a thumbnail of a document. You can convert every page or only the ones you list, and download them individually or as a ZIP."
+     ]
+    },
+    {
+     "h": "Choosing the resolution",
+     "p": [
+      "Resolution is measured in DPI, dots per inch. 72 DPI matches the page at its natural size and produces small files suitable for screens and quick previews. 150 DPI is a good all-round setting for reading on screen and for email. 300 DPI gives print quality and makes text crisp when zoomed in, but the files and the processing time grow quickly. An A4 page at 300 DPI is about 2480 by 3508 pixels, roughly 8.7 megapixels."
+     ]
+    },
+    {
+     "h": "Selecting pages",
+     "p": [
+      "Leave the page field empty to convert all pages, or type something like 1-3, 5 to get pages 1 to 3 and page 5. The tool checks your entry and explains problems, such as a page number that is higher than the number of pages in the document. A progress bar shows the page being rendered, and pictures appear in the list as they finish, so you can download the first pages while the rest continue."
+     ]
+    },
+    {
+     "h": "JPG or PNG?",
+     "p": [
+      "Choose JPG for pages that contain photographs; files are smaller. Choose PNG for pages with text, charts and line drawings, where PNG keeps edges sharp without compression artifacts. Pages are rendered on a white background in both cases."
+     ]
+    },
+    {
+     "h": "Limits and troubleshooting",
+     "p": [
+      "Password-protected PDFs cannot be opened; remove the password in the program that created it. Very large pages combined with a high DPI could exceed what a phone can draw, so the tool automatically lowers the resolution for those pages and tells you. Rendering is done by the same PDF engine that powers a browser viewer, so unusual fonts may very rarely look slightly different from your desktop reader."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "merge-pdf",
+   "name": "Merge PDF",
+   "short": "Join PDFs in any order",
+   "icon": "📚",
+   "cats": [
+    "PDF"
+   ],
+   "title": "Merge PDF - Combine PDF Files in Any Order, Free",
+   "description": "Merge multiple PDF files into one document and reorder them as you like. Free, private, runs entirely in your browser.",
+   "h1": "Merge PDF Files",
+   "intro": "Combine contracts, invoices, scans or chapters into a single PDF. Add your files, move them up or down until the order is right and merge. The merging happens locally using pdf-lib, so confidential documents never touch a server.",
+   "inputs": "two or more PDF files",
+   "action": "Arrange the files with the arrow buttons, remove any you do not need, and press Merge PDFs.",
+   "libs": "pdf-lib",
+   "related": [
+    "split-pdf",
+    "images-to-pdf",
+    "pdf-to-jpg",
+    "compress-image"
+   ],
+   "faq": [
+    {
+     "q": "Is there a limit on pages or files?",
+     "a": "Kilofold sets no limit. The practical limit is your device's memory, and merging several hundred megabytes may be slow on a phone."
+    },
+    {
+     "q": "Why can't I merge a password-protected PDF?",
+     "a": "Encrypted files must be unlocked first. Remove the password in your PDF viewer and try again."
+    },
+    {
+     "q": "Does the merged PDF lose quality?",
+     "a": "No. Pages are copied as they are, without re-rendering, so text stays sharp and images keep their quality."
+    },
+    {
+     "q": "Can I merge more than two files?",
+     "a": "Yes. Add as many PDFs as you need and arrange them in the order you want. The only practical limit is your device memory."
+    }
+   ],
+   "sections": [
+    {
+     "h": "What Merge PDF does",
+     "p": [
+      "Merge PDF combines two or more PDF files into one document, keeping all pages in the order you choose. It is useful for assembling an application from separate scans, joining chapters of a report, putting an invoice and its attachments into a single file, or combining signed and unsigned pages. The merged document is built on your device, so contracts and personal paperwork are never uploaded."
+     ]
+    },
+    {
+     "h": "How to merge in the right order",
+     "p": [
+      "Add all your PDFs, either by dropping them together or in several rounds. The list shows them in the order they will appear. Use the arrow buttons to move a file up or down and the cross to remove one. When the order is right, press Merge PDFs. The new file is called merged.pdf, and the result list shows how many pages it contains."
+     ]
+    },
+    {
+     "h": "Combining with other tools",
+     "p": [
+      "To merge photos or scans that are still images, first turn them into a PDF with Images to PDF, then bring the result here. After merging, use the Next buttons to split out a page range, convert pages to pictures, or compress. These actions pass your file along without uploading it anywhere."
+     ]
+    },
+    {
+     "h": "What is kept and what is not",
+     "p": [
+      "Pages are copied together with their text, images and page sizes, so mixed page sizes stay as they are. Features that apply to a whole document, such as bookmarks, form fields that link between files, and document-level security settings, may not carry over exactly. If you rely on those, check the merged file before sending it."
+     ]
+    },
+    {
+     "h": "Troubleshooting",
+     "p": [
+      "A password-protected or encrypted PDF cannot be merged; the tool will tell you that one of the files could not be read. Remove the protection in the program that created it and try again. Damaged files fail with the same message, so open each file in a viewer to find the faulty one. If merging many very large files is slow or stalls, merge them in two groups and then merge the two results."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "split-pdf",
+   "name": "Split PDF",
+   "short": "Extract any page range quickly",
+   "icon": "✂️",
+   "cats": [
+    "PDF"
+   ],
+   "title": "Split PDF - Extract Pages & Page Ranges Free",
+   "description": "Extract specific pages or ranges from a PDF into a new file. Free, private, and processed in your browser.",
+   "h1": "Split PDF and Extract Pages",
+   "intro": "Pull out just the pages you need, such as a single invoice from a statement or a chapter from a long report. Type a range like 1-3, 5, 8-10 and download a new PDF. Splitting is done locally, so your document stays on your device.",
+   "inputs": "a PDF file",
+   "action": "Enter the page ranges to extract, or split every page into its own file.",
+   "libs": "pdf-lib",
+   "related": [
+    "merge-pdf",
+    "pdf-to-jpg",
+    "images-to-pdf",
+    "compress-image"
+   ],
+   "faq": [
+    {
+     "q": "How do I write page ranges?",
+     "a": "Use commas to separate pages and hyphens for ranges, for example 1-3, 5, 8-10."
+    },
+    {
+     "q": "Can I split into one file per page?",
+     "a": "Yes. Choose the one-file-per-page option and download everything as a ZIP."
+    },
+    {
+     "q": "Does splitting change the pages?",
+     "a": "No. Pages are copied exactly as they are, including text, images and layout."
+    },
+    {
+     "q": "How do I download all the pieces?",
+     "a": "When more than one file is created, use Download All (.zip) to get them together, or download each file separately."
+    }
+   ],
+   "sections": [
+    {
+     "h": "What Split PDF does",
+     "p": [
+      "Split PDF cuts a document into smaller PDFs. Extract a few pages from a long report, separate chapters, pull out a single signature page, or break a scan of several documents into individual files. The tool reads your file in the browser and creates the new documents locally, so nothing is uploaded."
+     ]
+    },
+    {
+     "h": "Three output modes",
+     "p": [
+      "Each range as its own file turns every range you type into a separate PDF, so 1-3, 5, 8-10 gives three files. All ranges in one file combines the selected pages into a single new document, in the order you typed them, which is a quick way to keep only the pages you need. One file per page creates a separate PDF for every page, bundled into a ZIP for download."
+     ]
+    },
+    {
+     "h": "Writing page ranges",
+     "p": [
+      "Separate items with commas. A single number means one page, and two numbers with a dash mean a range, so 2-4 is pages 2, 3 and 4. Spaces are ignored. The tool shows an error as you type if something is wrong: a range that runs backwards like 5-3, a page that does not exist in this document, or characters that are not numbers. The page count is displayed above the field so you know the valid limits."
+     ]
+    },
+    {
+     "h": "Tips",
+     "p": [
+      "To remove pages from a document, list the pages you want to keep and use the one-file mode. To extract several unrelated pages as one document, use commas, such as 1, 4, 9. The new files are named after the original with the page range in the name, which keeps them easy to tell apart."
+     ]
+    },
+    {
+     "h": "Troubleshooting",
+     "p": [
+      "Encrypted or password-protected PDFs cannot be split because their pages cannot be read; unlock them first. If a file is reported as unreadable, it may be damaged or truncated from an interrupted download. Extremely large PDFs can take a while to process on a phone; try a computer or split in two steps."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "qr-code-generator",
+   "name": "QR Code Generator",
+   "short": "Make QR codes for anything",
+   "icon": "🔳",
+   "cats": [
+    "Utilities"
+   ],
+   "title": "QR Code Generator - Free PNG & SVG QR Codes",
+   "description": "Create QR codes for URLs, text and Wi-Fi in PNG or SVG. Free, no sign-up, generated locally in your browser.",
+   "h1": "QR Code Generator",
+   "intro": "Generate a QR code for a website, a message or your Wi-Fi network in seconds. Download it as a high-resolution PNG for print or a scalable SVG for design work. Codes are generated in your browser and never expire.",
+   "inputs": "a link, text or Wi-Fi details",
+   "action": "Type or paste your content, choose a size and error-correction level, then download PNG or SVG.",
+   "libs": "qrcode",
+   "related": [
+    "png-to-ico",
+    "resize-image",
+    "compress-image",
+    "zip-files"
+   ],
+   "faq": [
+    {
+     "q": "Do QR codes expire?",
+     "a": "Static QR codes made here contain the data itself, so they never expire and need no subscription."
+    },
+    {
+     "q": "How can I make a QR code easier to scan?",
+     "a": "Keep strong contrast between dark and light colours, leave a blank margin around the code and avoid printing it too small."
+    },
+    {
+     "q": "Can I add a logo to the QR code?",
+     "a": "This tool focuses on clean, reliable codes. If you place a logo on top yourself, use level H error correction and test that the code still scans."
+    },
+    {
+     "q": "Is a Wi-Fi QR code safe to share?",
+     "a": "It contains your network password in readable form for anyone who scans it, so display it only where you are happy for visitors to join. Because it is generated in your browser, the password is not sent to us."
+    }
+   ],
+   "sections": [
+    {
+     "h": "What this generator makes",
+     "p": [
+      "The QR Code Generator creates codes that phones scan with their camera, for a web address, for any text, or for joining a Wi-Fi network. Everything is generated locally in your browser, which matters especially for Wi-Fi codes because they contain your network password. You can download the code as a PNG image for documents and screens, or as SVG for print, where it stays sharp at any size."
+     ]
+    },
+    {
+     "h": "Link, text and Wi-Fi modes",
+     "p": [
+      "For a link, enter the full address including https://. For text, anything from a phone number to a short note works, but longer content makes a denser, harder-to-scan code. For Wi-Fi, enter the network name, choose the security type (WPA for almost every modern network, WEP for very old ones, or none for open networks), add the password, and tick Hidden network if the name is not broadcast. Special characters such as semicolons, colons and quotes in names or passwords are escaped correctly so phones read them properly."
+     ]
+    },
+    {
+     "h": "Size, error correction and colours",
+     "p": [
+      "Choose a size between 128 and 1024 pixels. The error-correction level decides how much of the code can be damaged or covered and still be read: L recovers 7 percent, M 15, Q 25 and H 30. Higher levels make a denser pattern, so use M for screens and H if the code will be printed on something that might get scuffed, or if you plan to overlay a logo. For colours, keep a dark foreground on a light background. The tool warns when contrast is too low or when the colours are inverted, because many scanners cannot read light-on-dark codes."
+     ]
+    },
+    {
+     "h": "Printing and placing codes",
+     "p": [
+      "Leave an empty border around the code, called the quiet zone, which the generator includes by default. Print it at least 2 by 2 centimetres for close scanning, and larger for posters. Test the finished code with a few different phones before printing a large run."
+     ]
+    },
+    {
+     "h": "Troubleshooting",
+     "p": [
+      "If the tool says there is too much data, shorten the text or lower the error-correction level. If a scan fails, increase the size, raise the contrast, or use a shorter link. Static codes generated here contain the content itself and never expire, but they cannot be edited later; if the destination changes, you need a new code."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "zip-files",
+   "name": "Zip & Unzip",
+   "short": "Create or extract ZIP archives",
+   "icon": "🗃️",
+   "cats": [
+    "Utilities"
+   ],
+   "title": "ZIP Creator & Extractor - Zip and Unzip Files Online",
+   "description": "Create ZIP archives or extract ZIP files in your browser. Free, private, and nothing is uploaded.",
+   "h1": "Create or Extract ZIP Files",
+   "intro": "Bundle many files into one ZIP to share or save space, or open a ZIP archive to download individual files. The archive is created and read locally, so private files are never uploaded.",
+   "inputs": "files to zip, or a ZIP archive",
+   "action": "Add files to create a ZIP, or drop a .zip archive to list and extract its contents.",
+   "libs": "jszip",
+   "related": [
+    "merge-pdf",
+    "compress-image",
+    "images-to-pdf",
+    "qr-code-generator"
+   ],
+   "faq": [
+    {
+     "q": "Can I open password-protected ZIP files?",
+     "a": "Not at the moment. Standard ZIP archives work, but encrypted archives need a desktop tool."
+    },
+    {
+     "q": "Does zipping reduce file size?",
+     "a": "Text and documents compress well, but images, videos and PDFs are already compressed so savings are small."
+    },
+    {
+     "q": "Will zipping make my files smaller?",
+     "a": "Text, documents and many spreadsheets shrink noticeably. Photos, videos and PDFs are already compressed, so the archive is mostly a convenient single package rather than a smaller one."
+    },
+    {
+     "q": "Is there a size limit?",
+     "a": "No fixed limit, but everything is processed in memory, so archives of several gigabytes may fail on phones. Use a desktop archiver for very large collections."
+    }
+   ],
+   "sections": [
+    {
+     "h": "What the ZIP tool does",
+     "p": [
+      "This tool works in both directions. Create a ZIP by adding any number of files of any type, name the archive and download a single .zip that is easy to attach or upload. Extract a ZIP by dropping an archive to see everything inside and download the files you want. All of it happens in your browser, so private documents are never uploaded."
+     ]
+    },
+    {
+     "h": "Creating an archive",
+     "p": [
+      "Switch to Create archive, add your files, and check the list. Give the archive a name and choose the compression: None is fastest and suits files that are already compressed, such as JPG, MP4 or PDF; Normal balances speed and size; Maximum squeezes text-like files the most. Files with the same name are kept and renamed automatically, so none is overwritten. A progress indicator shows the work for larger collections."
+     ]
+    },
+    {
+     "h": "Opening an archive",
+     "p": [
+      "Switch to Extract archive and drop a .zip file. You see the full list of files with their sizes, and can download any entry or use Download all files. Your browser may ask for permission to save several files at once. Files are unpacked only when you download them, so even a large archive opens instantly."
+     ]
+    },
+    {
+     "h": "Safety checks",
+     "p": [
+      "Archives can contain entries with deceptive paths, such as ones that begin with a slash or climb out of a folder with \"..\". These are shown as blocked and cannot be downloaded, and the file name for every download is reduced to a plain name so nothing can be written outside your download folder."
+     ]
+    },
+    {
+     "h": "Limits and troubleshooting",
+     "p": [
+      "Password-protected (encrypted) ZIP files and archives in other formats such as RAR or 7z cannot be opened. Archives with more than 5000 entries are refused to keep the page responsive. Zipping does not shrink files that are already compressed; a folder of JPG photos will stay about the same size. Folders cannot be dropped as folders, so select the files inside them."
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "png-to-jpg",
+   "name": "PNG to JPG",
+   "short": "Turn PNG into smaller JPG",
+   "icon": "🖼️",
+   "cats": [
+    "Images"
+   ],
+   "title": "PNG to JPG Converter - Free, Fast and Private",
+   "description": "Convert PNG images to JPG online in your browser. Batch convert, choose quality, download as ZIP. No upload and no sign-up needed.",
+   "h1": "Convert PNG to JPG",
+   "intro": "PNG files keep every pixel exactly, which makes them large. When you only need a photo to email, upload or print, a JPG is often a fraction of the size. Drop one or many PNG files here, pick the quality and download the JPG versions. Transparent areas are filled with white because JPG cannot store transparency.",
+   "inputs": "PNG images",
+   "action": "Drop your PNG files, adjust the quality slider if you like, and download each JPG or all of them as a ZIP.",
+   "libs": "Canvas API",
+   "related": [
+    "jpg-to-png",
+    "compress-image",
+    "png-to-webp",
+    "images-to-pdf"
+   ],
+   "faq": [
+    {
+     "q": "Will converting PNG to JPG reduce the file size?",
+     "a": "For photographs, almost always, often by a large factor. For flat graphics, logos and screenshots with few colors, a PNG can be smaller than a JPG, so check the size shown for the result."
+    },
+    {
+     "q": "What happens to transparent parts of my PNG?",
+     "a": "They become white, because JPG has no transparency. If you need to keep a transparent background, keep the PNG."
+    },
+    {
+     "q": "Does converting lose quality?",
+     "a": "JPG is a lossy format, so a small amount of detail is discarded. At the default 90 percent quality the difference is rarely visible in a photo. Text and sharp edges can show slight artifacts at lower settings."
+    }
+   ],
+   "sections": [
+    {
+     "h": "When to convert PNG to JPG",
+     "p": [
+      "Screenshots, exported images and photos saved as PNG can be many times larger than the same picture as a JPG. Upload forms, email attachments and websites often set size limits, and many older applications handle JPG better. Converting is the quickest way to get a smaller, widely accepted file."
+     ]
+    },
+    {
+     "h": "Step by step",
+     "p": [
+      "Add your PNG files by dropping them on the page or clicking to choose them. Set the quality, where a value near 90 percent is a good balance. Each file is converted immediately, and you can download single files or everything together as a ZIP."
+     ]
+    },
+    {
+     "h": "When to keep the PNG",
+     "p": [
+      "Keep PNG for logos, icons, diagrams and anything with a transparent background or very sharp text. Converting back to PNG later will not restore detail that JPG has already discarded."
+     ]
+    }
+   ],
+   "hidden": true
+  },
+  {
+   "slug": "jpg-to-png",
+   "name": "JPG to PNG",
+   "short": "Turn JPG into PNG",
+   "icon": "🖼️",
+   "cats": [
+    "Images"
+   ],
+   "title": "JPG to PNG Converter - Free, Fast and Private",
+   "description": "Convert JPG images to PNG online in your browser. Batch convert and download as ZIP. Your files are never uploaded.",
+   "h1": "Convert JPG to PNG",
+   "intro": "Some editors, design tools and upload forms ask for PNG files. This converter turns JPG pictures into PNG right in your browser, one at a time or in batches. PNG is lossless, so the converted file is saved without further quality loss, though it cannot bring back detail that the JPG already lost.",
+   "inputs": "JPG or JPEG images",
+   "action": "Drop your JPG files and the PNG versions appear at once. Download them one by one or as a ZIP.",
+   "libs": "Canvas API",
+   "related": [
+    "png-to-jpg",
+    "compress-image",
+    "jpg-to-webp",
+    "images-to-pdf"
+   ],
+   "faq": [
+    {
+     "q": "Does converting JPG to PNG improve quality?",
+     "a": "No. A JPG has already lost some detail when it was saved, and PNG cannot recover that. The PNG preserves the picture exactly as it looks now, so no more quality is lost when you edit and save it again."
+    },
+    {
+     "q": "Why is my PNG bigger than the JPG?",
+     "a": "PNG stores every pixel without lossy compression, so photographs produce much larger files than JPG. If size matters, keep the JPG or convert to WebP."
+    },
+    {
+     "q": "Will the PNG have a transparent background?",
+     "a": "No. A JPG has no transparency, so the PNG is fully opaque. Removing a background needs an image editor."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Why people convert JPG to PNG",
+     "p": [
+      "PNG is the usual choice for graphics work, because it can be edited and saved repeatedly without extra compression damage. Some programs, stores and form fields also accept PNG only. Converting is a quick way to meet those requirements."
+     ]
+    },
+    {
+     "h": "What to expect",
+     "p": [
+      "The picture looks identical to the JPG, but the file is usually several times bigger. That is normal for photographs. If you only need a smaller file, the Image Compressor or the JPG to WebP converter is a better fit."
+     ]
+    },
+    {
+     "h": "Step by step",
+     "p": [
+      "Drop one or more JPG files on the page. Conversion starts immediately and each PNG shows up in the list with its size. Download a single file, or choose the ZIP button to get all of them together."
+     ]
+    }
+   ],
+   "hidden": true
+  },
+  {
+   "slug": "png-to-webp",
+   "name": "PNG to WebP",
+   "short": "Shrink PNG with WebP",
+   "icon": "⚡",
+   "cats": [
+    "Images",
+    "Compress"
+   ],
+   "title": "PNG to WebP Converter - Smaller Images, Free & Private",
+   "description": "Convert PNG images to WebP in your browser to cut file size for websites. Batch convert, adjust quality, no upload and no sign-up.",
+   "h1": "Convert PNG to WebP",
+   "intro": "WebP files are usually much smaller than PNG at similar visual quality, which makes pages load faster. Drop your PNG files here and get WebP versions in seconds, with an adjustable quality setting. Everything runs on your device, so your images are not uploaded.",
+   "inputs": "PNG images",
+   "action": "Drop your PNG files, set the quality, and download the WebP results one by one or as a ZIP.",
+   "libs": "Canvas API",
+   "related": [
+    "jpg-to-webp",
+    "webp-to-png",
+    "compress-image",
+    "png-to-jpg"
+   ],
+   "faq": [
+    {
+     "q": "How much smaller is WebP than PNG?",
+     "a": "It depends on the image, but for photos and complex graphics WebP is often a lot smaller. Check the sizes shown beside each result, and keep the PNG if a particular file does not shrink."
+    },
+    {
+     "q": "Does WebP keep transparency?",
+     "a": "Yes. WebP supports transparent backgrounds, so logos and cut-out images keep them."
+    },
+    {
+     "q": "Why does the tool say my browser cannot create WebP?",
+     "a": "Some browsers, notably Safari, cannot encode WebP files. Open this page in Chrome, Edge or Firefox to convert."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Why use WebP on a website",
+     "p": [
+      "Images are usually the heaviest part of a page. WebP delivers similar looking pictures at a smaller size, which helps pages load faster on slow connections and can improve search performance. All modern browsers can display WebP."
+     ]
+    },
+    {
+     "h": "Choosing a quality",
+     "p": [
+      "A quality around 80 to 90 percent keeps images looking clean for most uses. Lower values make smaller files but can blur fine detail and text. Try a value, compare the result, and adjust."
+     ]
+    },
+    {
+     "h": "Compatibility",
+     "p": [
+      "WebP is supported by current versions of Chrome, Edge, Firefox and Safari. Some older software and print services do not open it, so keep the original PNG as well, and use the WebP to PNG tool if you need to go back."
+     ]
+    }
+   ],
+   "hidden": true
+  },
+  {
+   "slug": "webp-to-png",
+   "name": "WebP to PNG",
+   "short": "Turn WebP into PNG",
+   "icon": "🖼️",
+   "cats": [
+    "Images"
+   ],
+   "title": "WebP to PNG Converter - Free, Fast and Private",
+   "description": "Convert WebP images to PNG online in your browser, keeping transparency. Batch convert and download as ZIP. No upload, no sign-up.",
+   "h1": "Convert WebP to PNG",
+   "intro": "Saved a picture from a website and it came out as a WebP your editor will not open? This converter changes WebP files to PNG in your browser. PNG keeps transparent backgrounds, and it is accepted by nearly every program. Your files stay on your device.",
+   "inputs": "WebP images",
+   "action": "Drop your WebP files. PNG is selected as the output, and you can switch to JPG if you prefer a smaller file.",
+   "libs": "Canvas API",
+   "related": [
+    "webp-to-jpg",
+    "png-to-webp",
+    "compress-image",
+    "resize-image"
+   ],
+   "faq": [
+    {
+     "q": "Does the PNG keep the transparent background?",
+     "a": "Yes. PNG supports transparency, so transparent areas of the WebP stay transparent. If you convert to JPG instead, they become white."
+    },
+    {
+     "q": "Why is the PNG larger than the WebP?",
+     "a": "WebP compresses much more efficiently. PNG is lossless and bigger as a result. Use the Image Compressor afterwards if you need to reduce it."
+    },
+    {
+     "q": "Are animated WebP files supported?",
+     "a": "Only the first frame is converted, so you get a still image."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Why convert WebP to PNG",
+     "p": [
+      "Many image editors, presentation tools, print shops and upload forms still do not accept WebP. PNG works almost everywhere and keeps sharp edges and transparency, which makes it a safe choice for logos, screenshots and graphics."
+     ]
+    },
+    {
+     "h": "How it works",
+     "p": [
+      "Your browser decodes the WebP and draws it onto a canvas, then saves it as PNG, entirely on your device. Nothing is sent to a server, so it works even for private images and keeps working offline once the page has loaded."
+     ]
+    },
+    {
+     "h": "JPG instead of PNG?",
+     "p": [
+      "If the picture is a photo and you want a small file, switch the output to JPG. Use PNG when you need transparency or crisp text."
+     ]
+    }
+   ],
+   "hidden": true,
+   "base": "webp-to-jpg",
+   "preset": {
+    "format": "png"
+   }
+  },
+  {
+   "slug": "heic-to-png",
+   "name": "HEIC to PNG",
+   "short": "iPhone photos to PNG",
+   "icon": "📱",
+   "cats": [
+    "Images"
+   ],
+   "title": "HEIC to PNG Converter - Free and Private, No Upload",
+   "description": "Convert iPhone HEIC photos to PNG in your browser. Batch convert and download as ZIP. Free, private, no sign-up and no upload.",
+   "h1": "Convert HEIC to PNG",
+   "intro": "iPhones save photos as HEIC, which many Windows programs, websites and printers cannot open. This tool converts HEIC and HEIF photos to PNG right in your browser. PNG is lossless and opens everywhere, though the files are larger than JPG. Your photos never leave your device.",
+   "inputs": "HEIC or HEIF photos",
+   "action": "Drop your HEIC photos. PNG is preselected as the output, and you can switch to JPG for smaller files.",
+   "libs": "heic2any",
+   "related": [
+    "heic-to-jpg",
+    "compress-image",
+    "resize-image",
+    "images-to-pdf"
+   ],
+   "faq": [
+    {
+     "q": "Why are PNG files from HEIC so large?",
+     "a": "HEIC is a very efficient format, and PNG is lossless. A photo that is 2 MB as HEIC can be many megabytes as PNG. If you only need compatibility, choose JPG for a much smaller file."
+    },
+    {
+     "q": "Is the first conversion slow?",
+     "a": "The HEIC decoder is a fairly large component that loads the first time you use the tool, so the first photo can take a moment. After that, batches go faster."
+    },
+    {
+     "q": "Do I lose quality or photo information?",
+     "a": "The pixels are converted without extra lossy compression. Some metadata, such as location, may not be carried over to the PNG."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Why convert HEIC to PNG",
+     "p": [
+      "HEIC is the default photo format on iPhones, but Windows, many websites and plenty of software do not support it by default. Converting to PNG gives you a file that opens in any editor and keeps full image detail."
+     ]
+    },
+    {
+     "h": "Step by step",
+     "p": [
+      "Add your HEIC or HEIF files by dropping them on the page. Check that PNG is selected, and wait for each file to finish. Download single images, or get everything as one ZIP."
+     ]
+    },
+    {
+     "h": "JPG or PNG for photos?",
+     "p": [
+      "For ordinary photos, JPG is usually the better choice, since it is much smaller and accepted nearly everywhere. Pick PNG when you plan to edit the image further or need a lossless copy."
+     ]
+    }
+   ],
+   "hidden": true,
+   "base": "heic-to-jpg",
+   "preset": {
+    "format": "png"
+   }
+  },
+  {
+   "slug": "pdf-to-png",
+   "name": "PDF to PNG",
+   "short": "Turn PDF pages into PNG",
+   "icon": "🖨️",
+   "cats": [
+    "PDF",
+    "Images"
+   ],
+   "title": "PDF to PNG Converter - Free, Private, No Upload",
+   "description": "Convert PDF pages to high-quality PNG images in your browser. Choose pages and resolution, download as ZIP. No upload, no sign-up.",
+   "h1": "Convert PDF to PNG",
+   "intro": "Turn the pages of a PDF into sharp PNG images. Choose which pages to export and the resolution, and download each page or everything as a ZIP. The PDF is read and rendered on your device, so private documents are never uploaded.",
+   "inputs": "PDF files",
+   "action": "Open a PDF, choose the pages and resolution, with PNG as the format, and then convert.",
+   "libs": "PDF.js",
+   "related": [
+    "pdf-to-jpg",
+    "split-pdf",
+    "merge-pdf",
+    "compress-image"
+   ],
+   "faq": [
+    {
+     "q": "PNG or JPG for PDF pages?",
+     "a": "PNG keeps text and line art crisp and is lossless. JPG makes smaller files and suits pages that are mostly photos."
+    },
+    {
+     "q": "What resolution should I choose?",
+     "a": "A higher DPI gives sharper images and larger files. Use the lower settings for screens and previews and the higher ones for printing or zooming in."
+    },
+    {
+     "q": "Can I convert only some pages?",
+     "a": "Yes. Enter the page ranges you want, and only those pages are rendered."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Why convert PDF pages to PNG",
+     "p": [
+      "Images of PDF pages are handy for presentations, social posts, documentation and sharing a single page without sending the whole file. PNG gives clean text and graphics at any size."
+     ]
+    },
+    {
+     "h": "How it works",
+     "p": [
+      "The PDF is rendered page by page in your browser, drawn onto a canvas at the resolution you selected, and saved as a PNG file. Nothing leaves your device."
+     ]
+    },
+    {
+     "h": "Tips",
+     "p": [
+      "Very large PDFs or high DPI settings use a lot of memory. If the browser struggles, convert a few pages at a time or lower the resolution."
+     ]
+    }
+   ],
+   "hidden": true,
+   "base": "pdf-to-jpg",
+   "preset": {
+    "format": "png"
+   }
+  },
+  {
+   "slug": "jpg-to-pdf",
+   "name": "JPG to PDF",
+   "short": "Photos into one PDF",
+   "icon": "📄",
+   "cats": [
+    "PDF",
+    "Images"
+   ],
+   "title": "JPG to PDF Converter - Combine Photos into a PDF",
+   "description": "Convert JPG images to a PDF in your browser. Combine several photos, set the page size and order. Free and private, with no upload.",
+   "h1": "Convert JPG to PDF",
+   "intro": "Combine one or many JPG photos into a single PDF document. Choose A4, Letter or a page that fits each image, set the orientation and margins, and arrange the order. The PDF is created on your device, so your pictures are not uploaded anywhere.",
+   "inputs": "JPG, PNG or WebP images",
+   "action": "Add your photos, set the order, choose the page size, and create the PDF.",
+   "libs": "pdf-lib",
+   "related": [
+    "images-to-pdf",
+    "png-to-pdf",
+    "compress-image",
+    "merge-pdf"
+   ],
+   "faq": [
+    {
+     "q": "Can I put several JPG photos into one PDF?",
+     "a": "Yes. Add as many as you like, drag them into the order you want, and each becomes a page."
+    },
+    {
+     "q": "Will the image quality be reduced?",
+     "a": "JPG files are usually embedded as they are, so quality is kept. Rotated photos may be re-encoded."
+    },
+    {
+     "q": "How do I keep the PDF small?",
+     "a": "Compress or resize large photos first with the Image Compressor, and then build the PDF."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Why turn JPGs into a PDF",
+     "p": [
+      "A PDF is the standard format for sending several pictures as a single document, for example scanned receipts, ID copies, application forms or a photo report. Recipients can open it anywhere and print it on standard paper."
+     ]
+    },
+    {
+     "h": "Page size and layout",
+     "p": [
+      "Choose A4 or Letter for printing, or fit the page to each image to avoid white borders. Margins and orientation can be changed to suit the content."
+     ]
+    },
+    {
+     "h": "Privacy",
+     "p": [
+      "Because the PDF is built in your browser, sensitive documents such as ID cards never leave your computer or phone."
+     ]
+    }
+   ],
+   "hidden": true,
+   "base": "images-to-pdf"
+  },
+  {
+   "slug": "png-to-pdf",
+   "name": "PNG to PDF",
+   "short": "Screenshots into a PDF",
+   "icon": "📄",
+   "cats": [
+    "PDF",
+    "Images"
+   ],
+   "title": "PNG to PDF Converter - Free, Private, No Upload",
+   "description": "Convert PNG images and screenshots to a PDF in your browser. Combine several files, set page size and order. No upload and no sign-up.",
+   "h1": "Convert PNG to PDF",
+   "intro": "Turn PNG images, screenshots and graphics into a PDF file. Add several pictures, put them in the right order and choose how each page looks. Everything is done on your device, so nothing is uploaded.",
+   "inputs": "PNG, JPG or WebP images",
+   "action": "Add your PNG files, arrange them, choose the page size and create the PDF.",
+   "libs": "pdf-lib",
+   "related": [
+    "images-to-pdf",
+    "jpg-to-pdf",
+    "merge-pdf",
+    "compress-image"
+   ],
+   "faq": [
+    {
+     "q": "Does a PNG keep its transparency in a PDF?",
+     "a": "The picture is placed on the page, and transparent areas show the white page behind them."
+    },
+    {
+     "q": "Can I combine screenshots into one PDF?",
+     "a": "Yes. Add them all, reorder them if needed, and each one becomes a page in the same file."
+    },
+    {
+     "q": "Why is my PDF so large?",
+     "a": "PNG screenshots can be large. Reduce the sizes first with the Image Compressor, then create the PDF."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Common uses",
+     "p": [
+      "People turn PNG screenshots into PDFs to attach to reports, tickets and emails, or to turn designs and slides exported as images into a single shareable document."
+     ]
+    },
+    {
+     "h": "Page layout",
+     "p": [
+      "Pick A4 or Letter for printing, or fit the page to each image. You can also set the orientation and margins."
+     ]
+    },
+    {
+     "h": "Private by design",
+     "p": [
+      "The PDF is built locally in your browser. Nothing is sent to a server, which matters for confidential screenshots."
+     ]
+    }
+   ],
+   "hidden": true,
+   "base": "images-to-pdf"
+  },
+  {
+   "slug": "compress-jpg",
+   "name": "Compress JPG",
+   "short": "Make JPG files smaller",
+   "icon": "🗜️",
+   "cats": [
+    "Compress",
+    "Images"
+   ],
+   "title": "Compress JPG Online - Reduce JPG Size, Free and Private",
+   "description": "Reduce the size of JPG photos in your browser with a quality slider and live before and after sizes. No upload and no sign-up.",
+   "h1": "Compress JPG Images",
+   "intro": "Phone photos and camera images are often several megabytes. This tool compresses JPG files by re-encoding them at a quality you choose, and shows exactly how much space you save. It runs on your device, so your pictures are not uploaded.",
+   "inputs": "JPG or JPEG images",
+   "action": "Drop your JPG photos, move the quality slider, optionally limit the longest side, and download the smaller files.",
+   "libs": "Canvas API",
+   "related": [
+    "compress-image",
+    "compress-image-to-kb",
+    "resize-image",
+    "jpg-to-webp"
+   ],
+   "faq": [
+    {
+     "q": "How much can I reduce a JPG?",
+     "a": "Photos often shrink by well over half at 70 to 80 percent quality with little visible change. Already optimized files shrink less."
+    },
+    {
+     "q": "Which quality should I choose?",
+     "a": "Between 75 and 85 percent is a good balance for web and email. Go higher for printing."
+    },
+    {
+     "q": "How do I get a JPG below an exact size?",
+     "a": "Use the Compress to KB tool, which keeps shrinking the image until it is under the size you enter."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Why compress JPG photos",
+     "p": [
+      "Large photos slow down pages, fill mailboxes and are refused by upload forms. A smaller JPG sends faster and uses less storage, and in most cases it looks the same on screen."
+     ]
+    },
+    {
+     "h": "Quality versus size",
+     "p": [
+      "Lowering quality removes detail that is hard to see, so the file shrinks. Reducing the dimensions also helps a lot, because a photo of 4000 pixels wide is far larger than any screen needs."
+     ]
+    },
+    {
+     "h": "Keep the original",
+     "p": [
+      "Compression is not reversible. Save the compressed copy under a new name so you still have the full quality photo."
+     ]
+    }
+   ],
+   "hidden": true,
+   "base": "compress-image"
+  },
+  {
+   "slug": "compress-png",
+   "name": "Compress PNG",
+   "short": "Make PNG files smaller",
+   "icon": "🗜️",
+   "cats": [
+    "Compress",
+    "Images"
+   ],
+   "title": "Compress PNG Online - Reduce PNG Size, Free and Private",
+   "description": "Reduce PNG file size in your browser by resizing or converting to WebP or JPG. Live before and after sizes. No upload and no sign-up.",
+   "h1": "Compress PNG Images",
+   "intro": "PNG files are lossless, so they are often much larger than they need to be. This tool helps shrink them by limiting the dimensions or switching the output to WebP or JPG, and it shows the size saved for every file. Everything happens in your browser.",
+   "inputs": "PNG images",
+   "action": "Drop your PNG files and choose the output: keep PNG, or switch to WebP or JPG for much bigger savings. Optionally limit the longest side.",
+   "libs": "Canvas API",
+   "related": [
+    "compress-image",
+    "png-to-webp",
+    "png-to-jpg",
+    "resize-image"
+   ],
+   "faq": [
+    {
+     "q": "Why are PNG files hard to compress?",
+     "a": "PNG is lossless, so quality cannot simply be lowered. The big savings come from reducing the pixel dimensions or changing the format."
+    },
+    {
+     "q": "Which output saves the most?",
+     "a": "WebP keeps transparency and is usually much smaller than PNG. JPG is smallest for photos but has no transparency."
+    },
+    {
+     "q": "Will I lose the transparent background?",
+     "a": "Not with PNG or WebP output. JPG replaces transparent areas with white."
+    }
+   ],
+   "sections": [
+    {
+     "h": "Ways to make a PNG smaller",
+     "p": [
+      "Reduce the longest side if the image is bigger than you need, switch to WebP for a similar looking but smaller file, or use JPG for photographs. Screenshots with flat colors compress best as PNG or WebP."
+     ]
+    },
+    {
+     "h": "Step by step",
+     "p": [
+      "Drop your PNG files, choose the output format, and set a maximum size if you want one. The compressed files appear with the savings shown, ready to download."
+     ]
+    },
+    {
+     "h": "Compatibility",
+     "p": [
+      "WebP is supported by all current browsers but not by every older program. Use JPG or keep PNG when you need the widest compatibility."
+     ]
+    }
+   ],
+   "hidden": true,
+   "base": "compress-image"
+  },
+  {
+   "slug": "compress-image-to-20kb",
+   "name": "Compress to 20 KB",
+   "short": "Get images under 20 KB",
+   "icon": "🎯",
+   "cats": [
+    "Compress",
+    "Images"
+   ],
+   "title": "Compress Image to 20 KB Online - Free & Private",
+   "description": "Reduce a JPG, PNG or WebP image to under 20 KB in your browser. Free, no upload, no sign-up. Works for forms and portals with a 20 KB limit.",
+   "h1": "Compress an Image to 20 KB",
+   "intro": "Many online forms, application portals and email systems only accept pictures under 20 KB. A 20 KB limit is typical for signature and small photo uploads. This tool shrinks your image until it fits under 20 KB and tells you whether it succeeded. The work happens on your device, so your photo is never uploaded.",
+   "inputs": "JPG, PNG or WebP images",
+   "action": "The target is already set to 20 KB. Drop your image, and the result appears with its new size. You can change the target if the form asks for something different.",
+   "libs": "browser-image-compression",
+   "related": [
+    "compress-image-to-kb",
+    "resize-image",
+    "compress-image-to-50kb",
+    "compress-image-to-100kb"
+   ],
+   "faq": [
+    {
+     "q": "Can I really get my photo under 20 KB?",
+     "a": "Usually yes. Ordinary photos can be reduced a lot by lowering quality and, if needed, the pixel dimensions. Very large or very detailed images may not reach 20 KB in one go, and the tool then tells you so. In that case shrink the dimensions with the Image Resizer first and run it again."
+    },
+    {
+     "q": "Will the image still look good at 20 KB?",
+     "a": "At 20 KB you are asking for a very small file, so expect some softness and lower detail. That is normally fine for a signature or a small ID photo, but check the result before you upload. If it looks too rough, try a larger limit or a smaller original."
+    },
+    {
+     "q": "Why did my PNG turn into a JPG?",
+     "a": "PNG is a lossless format, so it cannot be squeezed to a small size by lowering quality. For small targets the tool saves PNG pictures as JPG, and the result note says when it did. You can pick another output format in the options."
+    },
+    {
+     "q": "Is my image uploaded anywhere?",
+     "a": "No. The compression runs inside your browser, so the photo stays on your device."
+    }
+   ],
+   "sections": [
+    {
+     "h": "When you need a file under 20 KB",
+     "p": [
+      "Government portals, job and exam applications, visa and ID forms, and some email or chat systems set a hard upload limit. A photo straight from a phone is often several megabytes, so it is rejected. Reducing it to 20 KB lets the upload go through without retaking the picture."
+     ]
+    },
+    {
+     "h": "How the size is reduced",
+     "p": [
+      "The tool re-encodes your image and lowers its quality step by step, and reduces the pixel dimensions only when quality alone is not enough, until the file is under 20 KB. It checks the final size and shows a note: a tick if the target was met, or a warning if it could not be reached. Keep your original file, because compression cannot be undone."
+     ]
+    },
+    {
+     "h": "Tips for better results",
+     "p": [
+      "Start with the original photo, not a copy that was already compressed. If a portal also requires certain dimensions, resize first and compress second. For a signature or a scanned document, a JPG saved at reduced size usually stays readable well below 100 KB."
+     ]
+    }
+   ],
+   "hidden": true,
+   "base": "compress-image-to-kb",
+   "preset": {
+    "kb": 20
+   }
+  },
+  {
+   "slug": "compress-image-to-50kb",
+   "name": "Compress to 50 KB",
+   "short": "Get images under 50 KB",
+   "icon": "🎯",
+   "cats": [
+    "Compress",
+    "Images"
+   ],
+   "title": "Compress Image to 50 KB Online - Free & Private",
+   "description": "Reduce a JPG, PNG or WebP image to under 50 KB in your browser. Free, no upload, no sign-up. Works for forms and portals with a 50 KB limit.",
+   "h1": "Compress an Image to 50 KB",
+   "intro": "Many online forms, application portals and email systems only accept pictures under 50 KB. A 50 KB limit is typical for passport style photos and small document scans. This tool shrinks your image until it fits under 50 KB and tells you whether it succeeded. The work happens on your device, so your photo is never uploaded.",
+   "inputs": "JPG, PNG or WebP images",
+   "action": "The target is already set to 50 KB. Drop your image, and the result appears with its new size. You can change the target if the form asks for something different.",
+   "libs": "browser-image-compression",
+   "related": [
+    "compress-image-to-kb",
+    "resize-image",
+    "compress-image-to-20kb",
+    "compress-image-to-100kb"
+   ],
+   "faq": [
+    {
+     "q": "Can I really get my photo under 50 KB?",
+     "a": "Usually yes. Ordinary photos can be reduced a lot by lowering quality and, if needed, the pixel dimensions. Very large or very detailed images may not reach 50 KB in one go, and the tool then tells you so. In that case shrink the dimensions with the Image Resizer first and run it again."
+    },
+    {
+     "q": "Will the image still look good at 50 KB?",
+     "a": "For a face photo or a simple scan, 50 KB is usually enough to stay clear and readable. Detailed photos lose some fine texture. Look at the result at full size before you upload."
+    },
+    {
+     "q": "Why did my PNG turn into a JPG?",
+     "a": "PNG is a lossless format, so it cannot be squeezed to a small size by lowering quality. For small targets the tool saves PNG pictures as JPG, and the result note says when it did. You can pick another output format in the options."
+    },
+    {
+     "q": "Is my image uploaded anywhere?",
+     "a": "No. The compression runs inside your browser, so the photo stays on your device."
+    }
+   ],
+   "sections": [
+    {
+     "h": "When you need a file under 50 KB",
+     "p": [
+      "Government portals, job and exam applications, visa and ID forms, and some email or chat systems set a hard upload limit. A photo straight from a phone is often several megabytes, so it is rejected. Reducing it to 50 KB lets the upload go through without retaking the picture."
+     ]
+    },
+    {
+     "h": "How the size is reduced",
+     "p": [
+      "The tool re-encodes your image and lowers its quality step by step, and reduces the pixel dimensions only when quality alone is not enough, until the file is under 50 KB. It checks the final size and shows a note: a tick if the target was met, or a warning if it could not be reached. Keep your original file, because compression cannot be undone."
+     ]
+    },
+    {
+     "h": "Tips for better results",
+     "p": [
+      "Start with the original photo, not a copy that was already compressed. If a portal also requires certain dimensions, resize first and compress second. For a signature or a scanned document, a JPG saved at reduced size usually stays readable well below 100 KB."
+     ]
+    }
+   ],
+   "hidden": true,
+   "base": "compress-image-to-kb",
+   "preset": {
+    "kb": 50
+   }
+  },
+  {
+   "slug": "compress-image-to-100kb",
+   "name": "Compress to 100 KB",
+   "short": "Get images under 100 KB",
+   "icon": "🎯",
+   "cats": [
+    "Compress",
+    "Images"
+   ],
+   "title": "Compress Image to 100 KB Online - Free & Private",
+   "description": "Reduce a JPG, PNG or WebP image to under 100 KB in your browser. Free, no upload, no sign-up. Works for forms and portals with a 100 KB limit.",
+   "h1": "Compress an Image to 100 KB",
+   "intro": "Many online forms, application portals and email systems only accept pictures under 100 KB. A 100 KB limit is common for profile photos, ID images and scanned pages. This tool shrinks your image until it fits under 100 KB and tells you whether it succeeded. The work happens on your device, so your photo is never uploaded.",
+   "inputs": "JPG, PNG or WebP images",
+   "action": "The target is already set to 100 KB. Drop your image, and the result appears with its new size. You can change the target if the form asks for something different.",
+   "libs": "browser-image-compression",
+   "related": [
+    "compress-image-to-kb",
+    "resize-image",
+    "compress-image-to-20kb",
+    "compress-image-to-50kb"
+   ],
+   "faq": [
+    {
+     "q": "Can I really get my photo under 100 KB?",
+     "a": "Usually yes. Ordinary photos can be reduced a lot by lowering quality and, if needed, the pixel dimensions. Very large or very detailed images may not reach 100 KB in one go, and the tool then tells you so. In that case shrink the dimensions with the Image Resizer first and run it again."
+    },
+    {
+     "q": "Will the image still look good at 100 KB?",
+     "a": "At 100 KB most photos remain clean at screen size, and text in scans stays readable. Large pictures may be scaled down a little to reach the target."
+    },
+    {
+     "q": "Why did my PNG turn into a JPG?",
+     "a": "PNG is a lossless format, so it cannot be squeezed to a small size by lowering quality. For small targets the tool saves PNG pictures as JPG, and the result note says when it did. You can pick another output format in the options."
+    },
+    {
+     "q": "Is my image uploaded anywhere?",
+     "a": "No. The compression runs inside your browser, so the photo stays on your device."
+    }
+   ],
+   "sections": [
+    {
+     "h": "When you need a file under 100 KB",
+     "p": [
+      "Government portals, job and exam applications, visa and ID forms, and some email or chat systems set a hard upload limit. A photo straight from a phone is often several megabytes, so it is rejected. Reducing it to 100 KB lets the upload go through without retaking the picture."
+     ]
+    },
+    {
+     "h": "How the size is reduced",
+     "p": [
+      "The tool re-encodes your image and lowers its quality step by step, and reduces the pixel dimensions only when quality alone is not enough, until the file is under 100 KB. It checks the final size and shows a note: a tick if the target was met, or a warning if it could not be reached. Keep your original file, because compression cannot be undone."
+     ]
+    },
+    {
+     "h": "Tips for better results",
+     "p": [
+      "Start with the original photo, not a copy that was already compressed. If a portal also requires certain dimensions, resize first and compress second. For a signature or a scanned document, a JPG saved at reduced size usually stays readable well below 100 KB."
+     ]
+    }
+   ],
+   "hidden": true,
+   "base": "compress-image-to-kb",
+   "preset": {
+    "kb": 100
+   }
+  },
+  {
+   "slug": "compress-image-to-200kb",
+   "name": "Compress to 200 KB",
+   "short": "Get images under 200 KB",
+   "icon": "🎯",
+   "cats": [
+    "Compress",
+    "Images"
+   ],
+   "title": "Compress Image to 200 KB Online - Free & Private",
+   "description": "Reduce a JPG, PNG or WebP image to under 200 KB in your browser. Free, no upload, no sign-up. Works for forms and portals with a 200 KB limit.",
+   "h1": "Compress an Image to 200 KB",
+   "intro": "Many online forms, application portals and email systems only accept pictures under 200 KB. A 200 KB limit is common for documents, certificates and larger photos. This tool shrinks your image until it fits under 200 KB and tells you whether it succeeded. The work happens on your device, so your photo is never uploaded.",
+   "inputs": "JPG, PNG or WebP images",
+   "action": "The target is already set to 200 KB. Drop your image, and the result appears with its new size. You can change the target if the form asks for something different.",
+   "libs": "browser-image-compression",
+   "related": [
+    "compress-image-to-kb",
+    "resize-image",
+    "compress-image-to-20kb",
+    "compress-image-to-50kb"
+   ],
+   "faq": [
+    {
+     "q": "Can I really get my photo under 200 KB?",
+     "a": "Usually yes. Ordinary photos can be reduced a lot by lowering quality and, if needed, the pixel dimensions. Very large or very detailed images may not reach 200 KB in one go, and the tool then tells you so. In that case shrink the dimensions with the Image Resizer first and run it again."
+    },
+    {
+     "q": "Will the image still look good at 200 KB?",
+     "a": "At 200 KB the quality loss is usually hard to notice at normal viewing size. This is a comfortable target for photos and scanned documents."
+    },
+    {
+     "q": "Why did my PNG turn into a JPG?",
+     "a": "PNG is a lossless format, so it cannot be squeezed to a small size by lowering quality. For small targets the tool saves PNG pictures as JPG, and the result note says when it did. You can pick another output format in the options."
+    },
+    {
+     "q": "Is my image uploaded anywhere?",
+     "a": "No. The compression runs inside your browser, so the photo stays on your device."
+    }
+   ],
+   "sections": [
+    {
+     "h": "When you need a file under 200 KB",
+     "p": [
+      "Government portals, job and exam applications, visa and ID forms, and some email or chat systems set a hard upload limit. A photo straight from a phone is often several megabytes, so it is rejected. Reducing it to 200 KB lets the upload go through without retaking the picture."
+     ]
+    },
+    {
+     "h": "How the size is reduced",
+     "p": [
+      "The tool re-encodes your image and lowers its quality step by step, and reduces the pixel dimensions only when quality alone is not enough, until the file is under 200 KB. It checks the final size and shows a note: a tick if the target was met, or a warning if it could not be reached. Keep your original file, because compression cannot be undone."
+     ]
+    },
+    {
+     "h": "Tips for better results",
+     "p": [
+      "Start with the original photo, not a copy that was already compressed. If a portal also requires certain dimensions, resize first and compress second. For a signature or a scanned document, a JPG saved at reduced size usually stays readable well below 100 KB."
+     ]
+    }
+   ],
+   "hidden": true,
+   "base": "compress-image-to-kb",
+   "preset": {
+    "kb": 200
+   }
+  }
+ ]
+}

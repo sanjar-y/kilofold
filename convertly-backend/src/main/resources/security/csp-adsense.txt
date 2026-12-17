@@ -1,0 +1,6 @@
+script-src 'unsafe-inline' https://pagead2.googlesyndication.com https://*.googlesyndication.com https://*.g.doubleclick.net https://*.google.com https://partner.googleadservices.com https://www.googletagservices.com https://fundingchoicesmessages.google.com https://*.gstatic.com https://*.adtrafficquality.google
+frame-src https://googleads.g.doubleclick.net https://*.googlesyndication.com https://*.google.com https://fundingchoicesmessages.google.com https://*.doubleclick.net
+img-src https:
+connect-src https://*.google.com https://*.googlesyndication.com https://*.doubleclick.net https://*.adtrafficquality.google https://fundingchoicesmessages.google.com https://*.g.doubleclick.net
+style-src https://*.googlesyndication.com https://*.google.com
+font-src https://fonts.gstatic.com

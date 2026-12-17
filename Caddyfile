@@ -1,0 +1,10 @@
+# SITE_ADDRESS=example.com  -> automatic HTTPS (Let's Encrypt), HTTP/2 and HTTP/3
+# unset                      -> plain HTTP on :80 for local testing
+{$SITE_ADDRESS::80} {
+	encode zstd gzip
+
+	@revalidate path /sw.js /manifest.json /
+	header @revalidate Cache-Control "no-cache"
+
+	reverse_proxy app:8080
+}

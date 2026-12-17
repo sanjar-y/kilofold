@@ -1,0 +1,10 @@
+**/node_modules
+**/target
+**/.git
+**/.idea
+**/.vscode
+convertly-backend/src/main/resources/static
+convertly-frontend/e2e/fixtures
+convertly-frontend/dist
+.env
+*.md
